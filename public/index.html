@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azven</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css?v=1.8">
+</head>
+<body>
+    <header>
+        <div class="site-title">
+            <a href="index.html">AZVEN</a>
+        </div>
+        <nav class="main-nav">
+            <a href="#">Today's Deals</a>
+            <a href="#">Gift Cards</a>
+            <a href="#">Sell</a>
+            <a href="#">Registry</a>
+        </nav>
+        <div class="header-right">
+            <div class="search-bar">
+                <input type="text" placeholder="Search AZVEN">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <a href="login.html" class="header-link"><i class="fa-solid fa-user"></i><span>Hello, Sign in</span></a>
+            <a href="#" class="header-link"><i class="fa-solid fa-box"></i><span>Returns & Orders</span></a>
+            <a href="cart.html" class="header-link"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">Cart</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-slider">
+            <div class="slider-container">
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" style="width:100%">
+                    <div class="hero-content">
+                        <h1>Intelligence in Design. Precision in Execution.</h1>
+                        <p>Discover curated collections of fine furniture and decor.</p>
+                        <a href="#" class="hero-button">Shop Now</a>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" style="width:100%">
+                    <div class="hero-content">
+                        <h1>The Future of Interior Design — Connected, Automated, Delivered.</h1>
+                        <p>Explore smart home solutions and innovative designs.</p>
+                        <a href="#" class="hero-button">Explore Now</a>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" style="width:100%">
+                    <div class="hero-content">
+                        <h1>Where Designs Meet Materials, and Trust Builds Everything.</h1>
+                        <p>High-quality materials for your next design project.</p>
+                        <a href="#" class="hero-button">Browse Materials</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2>🌟 Special Offers</h2>
+            <p class="subtitle">Exclusive deals on premium furniture and decor.</p>
+            <div class="product-grid">
+            </div>
+        </section>
+
+        <section class="shop-by-category">
+            <h2>🌟 Shop by Category</h2>
+            <p class="subtitle">Find the perfect pieces for every room in your home.</p>
+            <div class="category-container">
+                <ul class="category-list">
+                    <li class="category-item active" data-image="https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="living-room">
+                        <img src="https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Modern luxury living room with minimalist furniture" title="Living Room Designs" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Living Room Designs</h3>
+                            <p>1,200+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="kitchen">
+                        <img src="https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Sleek modular kitchen with integrated appliances" title="Kitchen & Dining" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Kitchen & Dining</h3>
+                            <p>850+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="bedroom">
+                        <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Cozy contemporary bedroom with a large window" title="Bedroom Collections" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Bedroom Collections</h3>
+                            <p>980+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://plus.unsplash.com/premium_photo-1664392094849-d007fe9b351c?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1920" data-category-id="bathroom-fixtures">
+                        <img src="https://plus.unsplash.com/premium_photo-1664392094849-d007fe9b351c?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=200" alt="Modern bathroom with stylish sink and fixtures" title="Bathroom Fixtures" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Bathroom Fixtures</h3>
+                            <p>620+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.pexels.com/photos/1957478/pexels-photo-1957478.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="office">
+                        <img src="https://images.pexels.com/photos/1957478/jpeg?auto=compress&cs=tinysrgb&w=200" alt="Ergonomic office workspace with a large monitor" title="Office Furniture" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Office Furniture</h3>
+                            <p>540+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="lighting">
+                        <img src="https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Ambient decorative lighting solutions hanging from a ceiling" title="Lighting Solutions" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Lighting Solutions</h3>
+                            <p>1,100+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.unsplash.com/photo-1722942117261-ec876f53cc5b?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1920" data-category-id="flooring">
+                        <img src="https://images.unsplash.com/photo-1722942117261-ec876f53cc5b?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=200" alt="Stylish tile flooring" title="Flooring & Tiles" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Flooring & Tiles</h3>
+                            <p>2,300+ items</p>
+                        </div>
+                    </li>
+                    <li class="category-item" data-image="https://images.pexels.com/photos/6580225/pexels-photo-6580225.jpeg?auto=compress&cs=tinysrgb&w=1920" data-category-id="walls">
+                        <img src="https://images.pexels.com/photos/6580225/pexels-photo-6580225.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Modern interior with architectural textured wall" title="Wall Treatments" loading="lazy" class="category-img">
+                        <div>
+                            <h3>Wall Treatments</h3>
+                            <p>890+ items</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="category-image-display">
+                    <img src="https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Modern luxury living room with minimalist furniture" id="category-image" data-category-display="living-room">
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-partners" id="partners">
+            <h2>🌟 Our Featured Partners</h2>
+            <p class="subtitle">Trusted professionals who bring design dreams to life.</p>
+            <div class="partner-grid">
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Modern house exterior">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>ModernForm Studio</h3>
+                    <p>Luxury home architecture & spatial planning.</p>
+                    <span class="category-tag">Architecture</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Beautiful living room setup">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>SpaceCraft Interiors</h3>
+                    <p>Turnkey interior design with custom detailing.</p>
+                    <span class="category-tag">Furniture</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Designer workspace with renders">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>RenderLux Studio</h3>
+                    <p>3D visualizations that bring designs to life.</p>
+                    <span class="category-tag">3D Visuals</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://plus.unsplash.com/premium_photo-1661962751752-cbf6a170c837?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Sleek modular kitchen">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>CraftEdge Modulars</h3>
+                    <p>Modular kitchens & wardrobes crafted with precision.</p>
+                    <span class="category-tag">Kitchen</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1685264066331-de74682cd983?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1632" alt="Modern ceiling lights">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>Lumos LightWorks</h3>
+                    <p>Smart lighting & decorative fixtures.</p>
+                    <span class="category-tag">Lighting</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1562447141-5ab151b2638f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Stylish painted interior wall">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>HueLine Paints</h3>
+                    <p>Luxury finishes, colors & textured walls.</p>
+                    <span class="category-tag">Paints</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Premium sofa in a cozy interior">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>SoftNest Furnishings</h3>
+                    <p>Custom sofas, upholstery & comfort designs.</p>
+                    <span class="category-tag">Furniture</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://plus.unsplash.com/premium_photo-1758334817151-fe354c91902a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074" alt="Tech-driven smart home environment">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>SenseHive Automation</h3>
+                    <p>Smart home integration for modern living.</p>
+                    <span class="category-tag">Automation</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://images.unsplash.com/photo-1714577998179-5bc0dbc3f75c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Ceiling with lighting grooves">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>SkyDecor Systems</h3>
+                    <p>False ceilings & premium wall treatments.</p>
+                    <span class="category-tag">Ceilings</span>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-image-container">
+                        <img src="https://plus.unsplash.com/premium_photo-1683120739323-0a920bdb15a4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074" alt="Peaceful minimalist interior">
+                        <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <h3>ZenAura Spaces</h3>
+                    <p>Designs guided by Vastu & wellness balance.</p>
+                    <span class="category-tag">Wellness</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <div class="footer-column">
+                <h3>Get to Know Us</h3>
+                <ul>
+                    <li><a href="#">About Azven</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Releases</a></li>
+                    <li><a href="#">Azven Science</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Make Money with Us</h3>
+                <ul>
+                    <li><a href="#">Sell products on Azven</a></li>
+                    <li><a href="#">Sell on Azven Business</a></li>
+                    <li><a href="#">Sell apps on Azven</a></li>
+                    <li><a href="#">Become an Affiliate</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Self-Publish with Us</a></li>
+                    <li><a href="#">Host an Azven Hub</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Azven Payment Products</h3>
+                <ul>
+                    <li><a href="#">Azven Business Card</a></li>
+                    <li><a href="#">Shop with Points</a></li>
+                    <li><a href="#">Reload Your Balance</a></li>
+                    <li><a href="#">Azven Currency Converter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Let Us Help You</h3>
+                <ul>
+                    <li><a href="#">Azven and COVID-19</a></li>
+                    <li><a href="#">Your Account</a></li>
+                    <li><a href="#">Your Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Replacements</a></li>
+                    <li><a href="#">Manage Your Content and Devices</a></li>
+                    <li><a href="#">Azven Assistant</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024, Azven.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+    <script src="main.js?v=1.6"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

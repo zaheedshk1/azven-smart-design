@@ -1,0 +1,184 @@
+
+     <!DOCTYPE html>
+     <html lang="en">
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Product Details - AZVEN</title>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+         <link rel="stylesheet" href="style.css">
+         <style>
+             .product-detail-container {
+                 display: flex;
+                 gap: 40px;
+                 margin-top: 40px;
+             }
+             .product-image-gallery {
+                 flex: 1;
+             }
+             .product-image-gallery img {
+                 width: 100%;
+                 border-radius: 8px;
+             }
+             .product-info {
+                 flex: 1;
+             }
+             .product-info h1 {
+                 font-size: 32px;
+                 margin-top: 0;
+             }
+             .product-info .price {
+                 font-size: 28px;
+                 color: #B12704;
+                 font-weight: bold;
+                 margin: 20px 0;
+             }
+             .product-info .description {
+                 line-height: 1.6;
+             }
+             .add-to-cart-btn {
+                 background-color: #FFD814; /* Amazon Yellow */
+                 color: #0F1111;
+                 border: none;
+                 padding: 15px 30px;
+                 font-size: 16px;
+                 font-weight: bold;
+                 border-radius: 50px;
+                 cursor: pointer;
+                 margin-top: 20px;
+                 transition: background-color 0.3s ease;
+             }
+             .add-to-cart-btn:hover {
+                 background-color: #F7CA00;
+             }
+         </style>
+     </head>
+     <body>
+        <header>
+            <div class="site-title">
+                <a href="index.html">AZVEN</a>
+            </div>
+            <nav class="main-nav">
+                <a href="#">Today's Deals</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Sell</a>
+                <a href="#">Registry</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search AZVEN">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <a href="login.html" class="header-link"><i class="fa-solid fa-user"></i><span>Hello, Sign in</span></a>
+                <a href="#" class="header-link"><i class="fa-solid fa-box"></i><span>Returns & Orders</span></a>
+                <a href="cart.html" class="header-link"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">Cart</span></a>
+            </div>
+        </header>
+
+         <main class="container">
+            <div class="product-detail-container">
+                <div class="product-image-gallery">
+                    <img id="main-product-image" src="" alt="Product Image">
+                </div>
+                <div class="product-info">
+                    <h1 id="product-title"></h1>
+                    <div class="price" id="product-price"></div>
+                    <div class="description" id="product-description"></div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+         </main>
+
+         <footer>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Get to Know Us</h3>
+                    <ul>
+                        <li><a href="#">About Azven</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Releases</a></li>
+                        <li><a href="#">Azven Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Make Money with Us</h3>
+                    <ul>
+                        <li><a href="#">Sell products on Azven</a></li>
+                        <li><a href="#">Sell on Azven Business</a></li>
+                        <li><a href="#">Sell apps on Azven</a></li>
+                        <li><a href="#">Become an Affiliate</a></li>
+                        <li><a href="#">Advertise Your Products</a></li>
+                        <li><a href="#">Self-Publish with Us</a></li>
+                        <li><a href="#">Host an Azven Hub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Azven Payment Products</h3>
+                    <ul>
+                        <li><a href="#">Azven Business Card</a></li>
+                        <li><a href="#">Shop with Points</a></li>
+                        <li><a href="#">Reload Your Balance</a></li>
+                        <li><a href="#">Azven Currency Converter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Let Us Help You</h3>
+                    <ul>
+                        <li><a href="#">Azven and COVID-19</a></li>
+                        <li><a href="#">Your Account</a></li>
+                        <li><a href="#">Your Orders</a></li>
+                        <li><a href="#">Shipping Rates & Policies</a></li>
+                        <li><a href="#">Returns & Replacements</a></li>
+                        <li><a href="#">Manage Your Content and Devices</a></li>
+                        <li><a href="#">Azven Assistant</a></li>
+                        <li><a href="#">Help</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024, Azven.com, Inc. or its affiliates</p>
+            </div>
+        </footer>
+
+         <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const urlParams = new URLSearchParams(window.location.search);
+                const productId = urlParams.get('id');
+
+                // NOTE: In a real application, you would fetch this data from a server
+                const products = {
+                    "1": {
+                        "id": "1",
+                        "image": "https://m.media-amazon.com/images/I/71k3eAeTzNL._AC_SL1500_.jpg",
+                        "title": "Modern Abstract Canvas Wall Art",
+                        "price": 59.99,
+                        "description": "A stunning piece of modern abstract art on canvas. Perfect for living rooms, bedrooms, and offices. High-quality print with vivid colors."
+                    },
+                    "2": {
+                        "id": "2",
+                        "image": "https://m.media-amazon.com/images/I/81PzT9sB9-L._AC_SL1500_.jpg",
+                        "title": "Minimalist Ceramic Vase",
+                        "price": 24.99,
+                        "description": "A beautiful and elegant ceramic vase with a minimalist design. Ideal for single stems or small bouquets. Adds a touch of modern sophistication."
+                    }
+                    // ... add other product details here
+                };
+
+                const product = products[productId];
+
+                if (product) {
+                    document.getElementById('main-product-image').src = product.image;
+                    document.getElementById('main-product-image').alt = product.title;
+                    document.getElementById('product-title').textContent = product.title;
+                    document.getElementById('product-price').textContent = `$${product.price}`;
+                    document.getElementById('product-description').textContent = product.description;
+                } else {
+                    // Handle case where product is not found
+                    document.querySelector('.product-detail-container').innerHTML = '<h2>Product not found</h2>';
+                }
+            });
+         </script>
+         <script src="cart.js"></script>
+     </body>
+     </html>
+     
